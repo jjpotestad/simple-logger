@@ -5,9 +5,9 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>io.github.jpotestad</groupId>
-  <artifactId>spring-logging-demo</artifactId>
+  <artifactId>mvp-logger</artifactId>
   <version>1.0.0-SNAPSHOT</version>
-  <name>Spring Logging Demo</name>
+  <name>mvp-logger</name>
 
   <properties>
     <java.version>17</java.version>

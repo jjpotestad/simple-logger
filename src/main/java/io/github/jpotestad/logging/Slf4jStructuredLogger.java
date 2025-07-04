@@ -16,7 +16,7 @@ class Slf4jStructuredLogger implements StructuredLogger {
     private String format(String message, Map<String, ?> kv) {
         if (kv == null || kv.isEmpty()) return message;
         StringJoiner joiner = new StringJoiner(",", "{", "}");
-        kv.forEach((k,v)-> joiner.add('\"'+k+'\"'+":"+'"'+String.valueOf(v)+'"'));
+        kv.forEach((k,v)-> joiner.add('\"'+k+'\"'+":"+'"'+v+'"'));
         return message + " " + joiner;
     }
 }
