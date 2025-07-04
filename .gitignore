@@ -1,0 +1,11 @@
+### VS Code ###
+.vscode/
+
+### Maven ###
+.mvn/
+
+### MAC
+.DS_Store
+
+### Compilado
+target/
