@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration>
     <property name="log-path" value="/Users/jpotestad/Documents/coppel/logs"/>
-    <property name="filename" value="mvp-logger"/>
+    <property name="filename" value="simple-logger"/>
 
     <appender name="Console" class="ch.qos.logback.core.ConsoleAppender">
         <layout class="ch.qos.logback.classic.PatternLayout">
             <Pattern>
-                %black(%d{ISO8601}) %highlight(%-5level) [%blue(%t)] %yellow(%C{1}): %msg%n%throwable
+                %black(%d{ISO8601}) %highlight(%-5level) [%blue(%t)] %yellow(%C{1}) - [%blue(transactionId %X{transactionId} userId %X{userId})] :  %msg %n
             </Pattern>
         </layout>
     </appender>
