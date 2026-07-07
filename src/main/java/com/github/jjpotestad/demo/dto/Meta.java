@@ -1,13 +1,13 @@
-package io.github.jpotestad.demo.dto;
+package com.github.jjpotestad.demo.dto;
 
 import java.time.LocalDateTime;
 
 import org.slf4j.MDC;
 import org.springframework.http.HttpStatus;
 
-/**
- * Meta
- */
+
+@lombok.Getter
+@lombok.Setter
 public class Meta {
 
     private String transactionID;
@@ -20,17 +20,5 @@ public class Meta {
         this.transactionID = MDC.get("transactionId");
         this.statusCode = statusCode.value();
         this.timestamp = LocalDateTime.now().toString();
-    }
-
-    public String getTransactionID() {
-        return transactionID;
-    }
-
-    public int getStatusCode() {
-        return statusCode;
-    }
-
-    public String getTimestamp() {
-        return timestamp;
     }
 }

@@ -1,4 +1,4 @@
-package io.github.jpotestad.logging;
+package com.github.jjpotestad.logging;
 import org.aspectj.lang.ProceedingJoinPoint;
 import org.aspectj.lang.annotation.Around;
 import org.aspectj.lang.annotation.Aspect;
@@ -26,7 +26,6 @@ class MethodLoggingAspect {
 
     private void log(Logger logger, LogLevel level, String msg) {
         switch (level) {
-            case TRACE -> logger.trace(msg);
             case DEBUG -> logger.debug(msg);
             case WARN -> logger.warn(msg);
             case ERROR -> logger.error(msg);

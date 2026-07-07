@@ -1,4 +1,4 @@
-package io.github.jpotestad.logging;
+package com.github.jjpotestad.logging;
 import java.lang.annotation.Documented;
 import java.lang.annotation.Retention;
 import java.lang.annotation.Target;

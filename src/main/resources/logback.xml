@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration>
+    <springProperty scope="context" name="appEnvironment" source="app.environment" defaultValue="default"/>
+
     <appender name="Console" class="ch.qos.logback.core.ConsoleAppender">
         <layout class="ch.qos.logback.classic.PatternLayout">
             <Pattern>
@@ -7,12 +9,16 @@
             </Pattern>
         </layout>
     </appender>
-    <!-- LOG everything at INFO level -->
+
+    <!-- Default LOG everything at INFO level for the root logger -->
     <root level="info">
         <appender-ref ref="Console" />
     </root>
-    <!-- LOG "com.coppel*" at TRACE level -->
-    <logger name="com.coppel" level="trace" additivity="false">
-        <appender-ref ref="Console" />
-    </logger>
+
+    <!-- Enable DEBUG level for specific packages/classes only in 'develop' or 'qa' environments -->
+    <if condition='property("appEnvironment").equals("develop") || property("appEnvironment").equals("qa")'>
+        <then>
+            <logger name="com.github.jjpotestad.demo.HelloService" level="DEBUG" />
+        </then>
+    </if>
 </configuration>

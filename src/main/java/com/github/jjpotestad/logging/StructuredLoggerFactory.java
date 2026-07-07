@@ -1,4 +1,4 @@
-package io.github.jpotestad.logging;
+package com.github.jjpotestad.logging;
 public final class StructuredLoggerFactory {
     private StructuredLoggerFactory() {}
     public static StructuredLogger getLogger(Class<?> source) {

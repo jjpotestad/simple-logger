@@ -1,4 +1,4 @@
-package io.github.jpotestad.demo;
+package com.github.jjpotestad.demo;
 
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

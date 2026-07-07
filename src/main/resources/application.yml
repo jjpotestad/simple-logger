@@ -1,3 +1,6 @@
 spring:
   application:
     name: simple-logger
+
+app:
+  environment: develop
