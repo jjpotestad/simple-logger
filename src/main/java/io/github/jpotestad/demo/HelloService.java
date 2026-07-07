@@ -7,10 +7,12 @@ import java.util.Map;
 
 @Service
 public class HelloService {
+    
     private final StructuredLogger log = StructuredLoggerFactory.getLogger(getClass());
+    
     @Loggable
     public String greet(String name) {
-        log.info("Greeting generated", Map.of("name", name));
-        return "Hola " + name + "!";
+        log.info("Saludo recibido", Map.of("name", name));
+        return String.format("Hola, bienvenido %s!", name);
     }
 }

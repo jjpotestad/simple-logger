@@ -1,6 +1,8 @@
-# Spring Logging Demo
+# Simple Logger Demo
+Api para logger simplificado con demo de uso
 
-MVP simplificado (todo en un solo módulo) con **JDK 17** y **Spring Boot 3.4.3**.
+## Author jjpotestad@github
+## Date 6/7/2026
 
 ## Ejecutar
 
@@ -20,5 +22,3 @@ public void doWork() { ... }
 StructuredLogger log = StructuredLoggerFactory.getLogger(getClass());
 log.info("Task done", Map.of("id", 1));
 ```
-
-© Julio 2025
